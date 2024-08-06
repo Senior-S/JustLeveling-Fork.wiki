@@ -1,6 +1,6 @@
 # [JL Fork Wiki](https://github.com/Senior-S/JustLeveling-Fork/wiki)
 
-<details open=""><summary>Aptitudes</summary>
+<details open=""><summary>[Aptitudes](https://github.com/Senior-S/JustLeveling-Fork/wiki/Aptitudes)</summary>
 <ul>
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Strength">Strength</a></li>
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Constitution">Constitution</a></li>
