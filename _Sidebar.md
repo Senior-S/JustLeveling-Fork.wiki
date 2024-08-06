@@ -1,0 +1,13 @@
+# [JL Fork Wiki](https://github.com/Senior-S/JustLeveling-Fork/wiki)
+
+<details open=""><summary>Aptitudes</summary>
+<ul>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Strength">Strength</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Constitution">Constitution</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Dexterity">Dexterity</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Defense">Defense</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Intelligence">Intelligence</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Building">Building</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Magic">Magic</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Luck">Luck</a></li>
+</details>
