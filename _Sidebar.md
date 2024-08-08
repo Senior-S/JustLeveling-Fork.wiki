@@ -11,3 +11,5 @@
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Magic">Magic</a></li>
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Luck">Luck</a></li>
 </details>
+
+<a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Supported-Mods">Supported Mods</a>
