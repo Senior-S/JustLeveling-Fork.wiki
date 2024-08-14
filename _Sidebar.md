@@ -12,5 +12,5 @@
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Luck">Luck</a></li>
 </details>
 
-<a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Resource-pack-support">Resource Packs</a>
+<a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Resource-pack-support">Resource Packs</a><br>
 <a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Supported-Mods">Supported Mods</a>
