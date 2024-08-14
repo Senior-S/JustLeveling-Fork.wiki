@@ -10,8 +10,8 @@ Conditions follows the next format:<br>
 So lets explain each part of the format and it's possible values:
 
 ### Types: (The types are case sensitive, so keep the [CamelCase](https://en.wikipedia.org/wiki/Camel_case) format.)
-* Aptitude (Requires the aptitude to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles/Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles/Comparators))
-* Stat (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles/Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles/Comparators))
+* Aptitude (Requires the aptitude to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* Stat (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 * EntityKilled (Requires the kill of a specific entity)
 * Special (Only used for dimensions at the moment)
 
@@ -32,7 +32,7 @@ So lets explain each part of the format and it's possible values:
 This part of the format only accept numbers, the unique exception is the *Special* type which requires a text.
 
 ## Adding a new title
-If you wanna add a new title you will require first some basic understanding of the [**conditions**](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles/Conditions).
+If you wanna add a new title you will require first some basic understanding of the [**conditions**](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Conditions).
 
 To add a new title you only need to add a new object into the `titleList`.<br>
 In this example I'll create the title **God**, it will require to have all aptitudes to level 32.<br>
