@@ -7,5 +7,7 @@ The template contains the original lang file with all of the messages and a text
 
 Feel free to edit anything inside the template, once that's done you can use the zip the folder again and use it as a resource pack, it will change everything inside.
 
-I highly recommend to delete the files that you haven't edited!
-So if you only edited the lang file, only keep the lang folder and erase the textures folder.
+## Important tips
+- Don't change folders names!
+- If you wanna add custom icons you will need to add an icon with the EXACT name as the one you wanna replace. (Basically overwrite the default one)
+- I highly recommend to delete the files that you haven't edited, so if you only edited the lang file, only keep the lang folder and erase the textures folder.
