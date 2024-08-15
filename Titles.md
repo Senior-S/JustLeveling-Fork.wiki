@@ -1,6 +1,8 @@
 This page is a overview of the file located at `config/JLFork/justleveling-fork.titles.json5`<br>
 *This file isn't automatically synchronized with the client so if you're hosting a server you need to manually give this file in the modpack folder to avoid issues!*
 
+If you have any error check logs, each possible error message is explained in the [**Errors**](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Errors) section.
+
 ## Conditions
 The conditions, as the name implies, are the conditions required to unlock that title.
 
@@ -77,5 +79,24 @@ I added this lines at the end of the file but you can add the lines anywhere on 
 
 After adding the lines to the file and applying the resource pack, if you have done everything fine, the title will look like this:<br>
 ![image](https://github.com/user-attachments/assets/f75c3164-c397-456d-9fec-eb2fb09478b1)
+
+## Errors
+If you have any error while adding your title the error will be logged into the console.<br>
+Here I'll explain all the meaning of the possible errors.
+
+As an example a general error will be logged like this:<br>
+`>> Error! Title rookie have a wrong formatted condition. (General)`
+
+*General:* The condition can't be split in 4 four exact parts.
+
+*Condition type:* The condition doesn't exists.
+
+*Comparator:* The comparator doesn't exists.
+
+*Value:* The value isn't a number or can't be parsed to a integer.
+
+*Aptitude name:* The aptitude name doesn't exists.
+
+*Stat name:* The defined stat doesn't exists.
 
 And that's it! Feel free to join the [discord](https://discord.com/invite/6c6cDU2mKj) if you have any issue and post it on the issues forum so I can personally help you ^^
