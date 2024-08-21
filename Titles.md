@@ -15,7 +15,14 @@ So lets explain each part of the format and it's possible values:
 * Aptitude (Requires the aptitude to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 * Stat (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 * EntityKilled (Requires the kill of a specific entity)
+* EntityKilledBy 
 * Special (Only used for dimensions at the moment)
+* BlockMined (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* ItemCrafted (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* ItemUsed (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* ItemBroken (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* ItemPickedUp (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* ItemDropped (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 
 ### Variable:
 * Aptitude name
