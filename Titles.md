@@ -23,6 +23,7 @@ So lets explain each part of the format and it's possible values:
 * ItemBroken (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 * ItemPickedUp (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
 * ItemDropped (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators))
+* Advancement (Requires the stat to match [`value`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Value) and [`comparator`](https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles#Comparators)) (If the advancement have a `/` it should be replaced with a `-`)
 
 ### Variable:
 * Aptitude name
