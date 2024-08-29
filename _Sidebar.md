@@ -14,6 +14,8 @@
 
 <a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles">Adding titles</a><br>
 
+<a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Tetra-integration">Tetra integration</a><br>
+
 <a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Resource-pack-support">Resource Packs</a><br>
 
 <a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Supported-Mods">Supported Mods</a>
