@@ -8,7 +8,6 @@ For tetra support use the next format on item name:
 - hoe
 - shovel
 
-Tiers are always based on vanilla ones, so as an example a **emerald** pickaxe will be considered a **stone** tier pickaxe.
 ## Possible tiers:
 - wood
 - stone
@@ -16,3 +15,5 @@ Tiers are always based on vanilla ones, so as an example a **emerald** pickaxe w
 - diamond
 - gold
 - netherite (Not tested)
+
+Tiers are always based on vanilla ones, so as an example a **emerald** pickaxe will be considered a **stone** tier pickaxe.
