@@ -26,6 +26,7 @@ So, having the internal arguments name, we can easily understand what we have do
 - "Strength" ~ Aptitude name, this is in what aptitude this passive will be. [Check all the original aptitudes here.](https://github.com/Senior-S/JustLeveling-Fork/wiki/Aptitudes)
 - "textures/skill/strength/passive_1.png" ~ Texture, the texture should be added using a resource pack. [Find the template for this here.](https://github.com/Senior-S/JustLeveling-Fork/wiki/Resource-pack-support)
 - "generic.attack_speed" ~ Attribute, the attribute that the passive will modify on level up.
+- "fac4ee09-94e0-4f3d-be36-2793546587b4" ~ Attribute UUID, as the argument name says, is the UUID of the attribute.
 - 8 ~ Attribute value, the attribute value is basically what will be the max value the attribute can be.
 - 4, 6, 8, 10 ~ Levels required, when the aptitude reaches the respective levels, it will unlock points to level up this passive. You can add as much numbers as you want separated with a comma.
 
