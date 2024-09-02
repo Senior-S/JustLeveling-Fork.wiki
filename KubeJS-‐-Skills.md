@@ -26,7 +26,8 @@ So, having the internal arguments name, we can easily understand what we have do
 - 5 ~ Required level to unlock the skill.
 - "textures/skill/strength/skill_1.png" ~ Texture, the texture should be added using a resource pack. [Find the template for this here.](https://github.com/Senior-S/JustLeveling-Fork/wiki/Resource-pack-support)
 
-Once the skill is added now we can start working on our own functions for the skill.
+Once the skill is added now we can start working on our own functions for the skill.<br>
+The next part can be done in a server or client script with no problems.
 <br>
 First we need to be able to check if the player have the required skill enabled, to do that you need to load the `RegistrySkills` class.<br>
 `const $RegistrySkills = Java.loadClass('com.seniors.justlevelingfork.registry.RegistrySkills')`<br>
