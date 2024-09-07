@@ -18,6 +18,7 @@
 <ul>
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/KubeJS-%E2%80%90-Passives">Adding a passive</a></li>
 <li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/KubeJS-%E2%80%90-Skills">Adding a skill</a></li>
+<li><a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Checking-Aptitudes.">Checking aptitudes</a></li>
 </details>
 
 <a href="https://github.com/Senior-S/JustLeveling-Fork/wiki/Titles">Adding titles</a><br>
