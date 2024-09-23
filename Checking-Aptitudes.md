@@ -9,7 +9,7 @@ ItemEvents.rightClicked(e => {
     // First we need to get the aptitude capability of the player.
     const capability = $AptitudeCapability.get(player);
     // Then we can get the required level of the aptitude we're searching for.
-    const strengthLevel = capability.getAptitudeLevel("Strength");
+    const strengthLevel = capability.getAptitudeLevel("strength");
 })
 ```
 Simple as that we can get the aptitude level of a player.
