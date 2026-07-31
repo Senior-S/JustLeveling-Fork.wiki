@@ -1,5 +1,3 @@
-This feature is only available from 1.0.1!
-
 # What's a passive?
 Passives can have multiple levels and it can modify any attribute of the player.
 As an example you can have a passive that let's the player have more health as he level up.
